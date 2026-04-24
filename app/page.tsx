@@ -81,7 +81,7 @@ export default function Home() {
   useEffect(() => {
     if (typeof window !== 'undefined') {
       const hostname = window.location.hostname;
-      setApiUrl(`http://${hostname}:8000/api`);
+      setApiUrl(`gdb-backend-production-7169.up.railway.app`);
       
       const savedToken = localStorage.getItem('gdb_token');
       if (savedToken) {
